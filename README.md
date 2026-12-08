@@ -44,7 +44,7 @@ Para depurar la API sin gateway: `docker compose -f docker-compose.yml -f docker
 | `pruebas/` | `test_api.py` (20 casos), `test_modelo.py` (10), `locustfile.py` (carga) |
 | `entrenamiento/`, `datos/`, `resultados/` | Entrenamiento, 160 imágenes y evaluación (más `mejora_robustez.py`) |
 | `scripts/` | `medir_escala.py` (hito 5), `calcular_costos.py` (hito 7) |
-| `docs/` | Diagrama de secuencia, problema de las réplicas, preguntas de la defensa, borrador del informe |
+
 
 ## Seguridad
 - La clave llega por variable de entorno (`.env`, ignorado por git). Compose se niega a arrancar si no está definida.
@@ -52,7 +52,3 @@ Para depurar la API sin gateway: `docker compose -f docker-compose.yml -f docker
 - TLS 1.2/1.3 en el gateway, cabeceras de seguridad, contenedores de API y dashboard sin usuario root.
 - `modelo` y `api` no se publican al PC: solo se entra por el gateway.
 
-## Límites conocidos
-Certificado autofirmado; cada réplica de la API lleva su propio contador de límite, historial y métricas
-(ver `docs/replicas.md`); el modelo no detecta errores que forman otra palabra válida y pierde calidad con imágenes borrosas.
-Vocabulario de la librería `wordfreq` (CC BY-SA 4.0).
