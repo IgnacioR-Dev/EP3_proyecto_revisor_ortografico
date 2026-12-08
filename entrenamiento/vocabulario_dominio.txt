@@ -1,0 +1,5 @@
+# Vocabulario de dominio: palabras que son correctas en TU institucion aunque no esten en un diccionario general.
+# Una palabra por linea. Las lineas que empiezan con # se ignoran.
+duoc
+taite
+ava

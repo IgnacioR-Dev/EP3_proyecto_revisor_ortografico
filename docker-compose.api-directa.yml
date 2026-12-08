@@ -1,0 +1,5 @@
+# Solo para depurar: publica la API sin pasar por el gateway en http://localhost:8000 (UNA replica).
+#   docker compose -f docker-compose.yml -f docker-compose.api-directa.yml up --build
+services:
+  api:
+    ports: ["8000:8000"]

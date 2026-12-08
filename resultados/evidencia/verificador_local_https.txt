@@ -1,0 +1,23 @@
+OK    GET /salud responde 200 sin clave
+OK    GET /openapi.json (Swagger) publicado
+OK    POST /v1/revisiones sin clave -> 401
+OK    clave incorrecta -> 401
+OK    archivo de tipo no soportado -> 415
+OK    archivo que no es imagen -> 400
+OK    sin archivo -> 422
+OK    imagen de mas de 5 MB -> 413
+OK    imagen valida -> 200
+OK    respuesta incluye 'id'
+OK    respuesta incluye 'decision'
+OK    respuesta incluye 'motivo_decision'
+OK    respuesta incluye 'resumen'
+OK    respuesta incluye 'faltas'
+OK    respuesta incluye 'dudosas'
+OK    respuesta incluye 'latencia_ms'
+OK    decision es APROBAR, CORREGIR o REVISION_MANUAL
+OK    cada falta trae palabra, sugerencias, motivo y caja
+OK    GET /v1/revisiones (historial) -> 200 y lista
+OK    GET /v1/metricas -> 200
+OK    metricas incluyen latencia p50, p95 y p99
+
+21 de 21 comprobaciones correctas.

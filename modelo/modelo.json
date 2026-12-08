@@ -1,0 +1,49 @@
+{
+  "params": {
+    "umbral_zipf": 1.5,
+    "razon_tilde": 2,
+    "conf_ocr_min": 0,
+    "largo_minimo": 3,
+    "distancia_max": 1,
+    "psm": 3,
+    "idioma_ocr": "spa",
+    "max_sugerencias": 3
+  },
+  "vocabulario_dominio": [
+    "ava",
+    "duoc",
+    "taite"
+  ],
+  "meta": {
+    "version": "1.0.0",
+    "creado": "2026-11-25",
+    "vocabulario": "wordfreq (CC BY-SA 4.0)",
+    "imagenes_train": 100,
+    "busqueda": "240 combinaciones",
+    "metricas": {
+      "train": {
+        "imagen": {
+          "accuracy": 0.99,
+          "precision": 0.9828,
+          "recall": 1.0,
+          "f1": 0.9913,
+          "matriz": {
+            "TP": 57,
+            "TN": 42,
+            "FP": 1
+          },
+          "imagenes": 100
+        },
+        "palabra": {
+          "precision": 0.9759,
+          "recall": 0.9878,
+          "f1": 0.9818,
+          "tp": 81,
+          "fp": 2,
+          "fn": 1,
+          "sugerencia_top1": 0.9136
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# Sistema completo en el PC (sin AWS):   docker compose up --build
+# Escalar (hito 5):                       docker compose up -d --build --scale modelo=2 --scale api=2
+#
+#   curl / Postman / Locust --https:8443--> gateway (nginx, TLS) --> api (xN) --> modelo (xN)
+#   Dashboard (:8501) --https--> gateway --> api --> modelo        (el dashboard NUNCA llama al modelo directo)
+#
+# Solo el gateway (8443, 8081) y el dashboard (8501) se publican en el PC: modelo y api quedan en la red interna.
+# Por eso se pueden escalar: varias replicas no pueden compartir un mismo puerto publicado.
+services:
+  modelo:
+    build: { context: ., dockerfile: Dockerfile.modelo }   # mismo contrato que SageMaker (/ping, /invocations)
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8080/ping')"]
+      interval: 10s
+      retries: 5
+    deploy: { resources: { limits: { cpus: "1.0", memory: 1g } } }   # igual que una instancia chica: se ve el efecto de escalar
+  api:
+    build: { context: ., dockerfile: Dockerfile.api }
+    environment:
+      MODELO_URL: http://modelo:8080
+      API_KEY: ${API_KEY:?Defina API_KEY en el archivo .env (copie .env.example)}
+      LIMITE_POR_MINUTO: ${LIMITE_POR_MINUTO:-60}
+      MAX_MB: "5"
+    depends_on: { modelo: { condition: service_healthy } }
+    deploy: { resources: { limits: { cpus: "0.5", memory: 256m } } }
+  gateway:
+    build: { context: ./gateway }
+    environment: { HTTPS_PUBLICO: "8443" }
+    ports: ["8443:443", "8081:80"]
+    depends_on: { api: { condition: service_healthy } }
+  dashboard:
+    build: { context: ., dockerfile: Dockerfile.dashboard }
+    environment:
+      API_URL: https://gateway            # pasa por el gateway: se ejercita el mismo camino https que un cliente externo
+      API_VERIFY_TLS: "false"             # certificado autofirmado de la prueba local
+      API_KEY: ${API_KEY:?Defina API_KEY en el archivo .env (copie .env.example)}
+    ports: ["8501:8501"]
+    depends_on: { gateway: { condition: service_started } }

@@ -1,0 +1,9 @@
+FROM python:3.13-slim
+WORKDIR /app
+RUN pip install --no-cache-dir streamlit==1.67.0 pandas==3.0.5 requests==2.34.2 pillow==12.3.0
+COPY dashboard ./dashboard
+EXPOSE 8501
+HEALTHCHECK --interval=15s --retries=5 CMD python -c "import urllib.request as u; u.urlopen('http://localhost:8501/_stcore/health')"
+RUN useradd --create-home dash
+USER dash
+CMD ["streamlit", "run", "dashboard/dashboard.py", "--server.port=8501", "--server.address=0.0.0.0", "--browser.gatherUsageStats=false"]

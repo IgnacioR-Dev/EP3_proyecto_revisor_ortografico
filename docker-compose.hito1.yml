@@ -1,0 +1,10 @@
+# solo el modelo, publicado en http://localhost:8080 para probar /ping y /invocations con curl.
+#   docker compose -f docker-compose.hito1.yml up --build
+services:
+  modelo:
+    build: { context: ., dockerfile: Dockerfile.modelo }
+    ports: ["8080:8080"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8080/ping')"]
+      interval: 10s
+      retries: 5

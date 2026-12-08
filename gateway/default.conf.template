@@ -1,0 +1,32 @@
+# Puerta de entrada: termina TLS (https), reparte la carga entre las replicas de la API y esconde la red interna.
+# Docker resuelve el nombre "api" a la IP de cada replica; "resolver" hace que nginx vuelva a preguntar cada 5 s,
+# asi al escalar (docker compose up --scale api=3) las replicas nuevas entran sin reiniciar el gateway.
+resolver 127.0.0.11 valid=5s ipv6=off;
+
+# Puerto 80: no entrega datos de la API, solo redirige a https.
+server {
+    listen 80;
+    return 301 https://$host:${HTTPS_PUBLICO}$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    ssl_certificate     /etc/nginx/certs/servidor.crt;
+    ssl_certificate_key /etc/nginx/certs/servidor.key;
+    ssl_protocols       TLSv1.2 TLSv1.3;
+    ssl_prefer_server_ciphers on;
+    client_max_body_size 6m;          # un poco mas que el limite de 5 MB de la API (el resto lo valida la API)
+    server_tokens off;
+
+    add_header Strict-Transport-Security "max-age=31536000" always;
+    add_header X-Content-Type-Options "nosniff" always;
+
+    location / {
+        set $destino http://api:8000;
+        proxy_pass $destino;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_read_timeout 90s;
+    }
+}

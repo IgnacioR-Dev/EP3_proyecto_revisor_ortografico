@@ -1,0 +1,12 @@
+FROM python:3.13-slim
+WORKDIR /app
+RUN pip install --no-cache-dir fastapi==0.165.0 uvicorn==0.54.0 python-multipart==0.0.32 pillow==12.3.0 requests==2.34.2
+COPY app/__init__.py ./app/__init__.py
+COPY app/api.py ./app/api.py
+ENV PYTHONPATH=/app
+EXPOSE 8000
+HEALTHCHECK --interval=10s --retries=5 CMD python -c "import urllib.request as u; u.urlopen('http://localhost:8000/salud')"
+# Usuario sin privilegios: si alguien vulnera la API, no es root dentro del contenedor.
+RUN useradd --create-home apiuser
+USER apiuser
+CMD ["uvicorn", "app.api:crear_app_desde_entorno", "--factory", "--host", "0.0.0.0", "--port", "8000"]

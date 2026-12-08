@@ -1,0 +1,161 @@
+archivo,particion,dificultad,tiene_faltas,palabras_con_falta,palabras_correctas,tipos,texto
+img_000.png,train,facil,1,postulasión|pllazo,postulación|plazo,confusion|duplicar,Inscripciones disponibles / El pllazo de postulasión termina pronto / Atención de lunes a viernes por la mañana
+img_001.png,train,media,1,escuella,escuela,duplicar,Inscripciones disponibles / Aprende con especialistas de la industria / Organiza la escuella de informática
+img_002.png,train,facil,1,programacción|Entrda,programación|Entrada,duplicar|omitir,Curso de programacción / Te esperamos en el auditorio principal / Entrda liberada para estudiantes
+img_003.png,train,dificil,1,profezional,profesional,confusion,Programa de práctica profezional / Te esperamos en el auditorio principal / Cupos limitados por orden de llegada
+img_004.png,train,media,1,libeada|Entrda,liberada|Entrada,omitir|omitir,Programa de práctica profesional / El plazo de postulación termina pronto / Entrda libeada para estudiantes
+img_005.png,test,media,1,esperaos,esperamos,omitir,Ceremonia de titulación / Te esperaos en el auditorio principal / Más información en la secretaría académica
+img_006.png,test,facil,0,,,,Ceremonia de titulación / Te esperamos en el auditorio principal / Atención de lunes a viernes por la mañana
+img_007.png,test,media,1,lmitados|Inbita,limitados|Invita,omitir|confusion,Taller de inteligencia artificial / Inbita a tus compañeros y a tu familia / Cupos lmitados por orden de llegada
+img_008.png,train,facil,1,comunicacinoes|seamna,comunicaciones|semana,transponer|transponer,Jornada de orientación / Esta seamna se realizará la actividad de bienvenida / Dirección de comunicacinoes
+img_009.png,train,facil,0,,,,Curso de programación / Trae tu credencial y tu cédula de identidad / Organiza la escuela de informática
+img_010.png,train,facil,1,realizara,realizará,tilde,Semana de la innovación / Esta semana se realizara la actividad de bienvenida / Entrada liberada para estudiantes
+img_011.png,train,dificil,1,lelgada,llegada,transponer,Beca de excelencia académica / Te esperamos en el auditorio principal / Cupos limitados por orden de lelgada
+img_012.png,train,dificil,0,,,,Feria de empleo / Conoce las oportunidades de trabajo para ti / Atención de lunes a viernes por la mañana
+img_013.png,test,facil,1,mñaana|Atenkión,mañana|Atención,transponer|confusion,Programa de práctica profesional / La actividad es gratuita para todos los estudiantes / Atenkión de lunes a viernes por la mñaana
+img_014.png,test,facil,0,,,,Concurso de proyectos / Más de cien empresas estarán presentes / Cupos limitados por orden de llegada
+img_015.png,test,dificil,0,,,,Taller de inteligencia artificial / Consulta los requisitos con tu coordinador académico / Entrada liberada para estudiantes
+img_016.png,train,media,1,Diirección|practica|Prgrama,Dirección|práctica|Programa,duplicar|tilde|omitir,Prgrama de practica profesional / Más de cien empresas estarán presentes / Diirección de comunicaciones
+img_017.png,train,media,0,,,,Matrícula abierta / Esta semana se realizará la actividad de bienvenida / Cupos limitados por orden de llegada
+img_018.png,train,facil,1,Atencin,Atención,omitir,Feria de empleo / La actividad es gratuita para todos los estudiantes / Atencin de lunes a viernes por la mañana
+img_019.png,train,facil,1,proyektos,proyectos,confusion,Concurso de proyektos / Revisa la información en nuestro sitio web / Más información en la secretaría académica
+img_020.png,train,facil,0,,,,Exposición de trabajos / Participa y gana premios para tu carrera / Atención de lunes a viernes por la mañana
+img_021.png,test,dificil,0,,,,Ceremonia de titulación / Habrá café y una presentación de los proyectos / Cupos limitados por orden de llegada
+img_022.png,test,facil,0,,,,Noche de talentos / El plazo de postulación termina pronto / Más información en la secretaría académica
+img_023.png,test,media,1,libberada,liberada,duplicar,Curso de programación / Inscríbete hasta el viernes en la sede Concepción / Entrada libberada para estudiantes
+img_024.png,train,facil,0,,,,Exposición de trabajos / Trae tu credencial y tu cédula de identidad / Dirección de comunicaciones
+img_025.png,train,dificil,0,,,,Seminario de tecnología / Habrá café y una presentación de los proyectos / Organiza la escuela de informática
+img_026.png,train,media,1,terrmina,termina,duplicar,Campeonato deportivo / El plazo de postulación terrmina pronto / Cupos limitados por orden de llegada
+img_027.png,train,media,1,acdémico|coordinadr|esutdiantes,académico|coordinador|estudiantes,omitir|omitir|transponer,Semana de la innovación / Consulta los requisitos con tu coordinadr acdémico / Entrada liberada para esutdiantes
+img_028.png,train,dificil,0,,,,Inscripciones disponibles / Revisa la información en nuestro sitio web / Más información en la secretaría académica
+img_029.png,test,media,1,seremonia|compañers|estudiaantes,Ceremonia|compañeros|estudiantes,confusion|omitir|duplicar,seremonia de titulación / Invita a tus compañers y a tu familia / Entrada liberada para estudiaantes
+img_030.png,test,facil,0,,,,"Seminario de tecnología / Los cupos son limitados, reserva tu lugar / Entrada liberada para estudiantes"
+img_031.png,test,facil,1,deportio|esperramos,deportivo|esperamos,omitir|duplicar,Campeonato deportio / Te esperramos en el auditorio principal / Cupos limitados por orden de llegada
+img_032.png,train,facil,1,Chrala,Charla,transponer,Chrala de ciberseguridad / Invita a tus compañeros y a tu familia / Cupos limitados por orden de llegada
+img_033.png,train,facil,1,cibrseguridad,ciberseguridad,omitir,Charla de cibrseguridad / Invita a tus compañeros y a tu familia / Organiza la escuela de informática
+img_034.png,train,facil,0,,,,Campeonato deportivo / Invita a tus compañeros y a tu familia / Atención de lunes a viernes por la mañana
+img_035.png,train,media,0,,,,Inscripciones disponibles / Consulta los requisitos con tu coordinador académico / Más información en la secretaría académica
+img_036.png,train,dificil,0,,,,Noche de talentos / Revisa la información en nuestro sitio web / Organiza la escuela de informática
+img_037.png,test,media,1,esarán|lmitados,estarán|limitados,omitir|omitir,Beca de excelencia académica / Más de cien empresas esarán presentes / Cupos lmitados por orden de llegada
+img_038.png,test,facil,0,,,,Curso de programación / Habrá café y una presentación de los proyectos / Atención de lunes a viernes por la mañana
+img_039.png,test,media,1,sesretaría|bienveinda,secretaría|bienvenida,confusion|transponer,Charla de ciberseguridad / Esta semana se realizará la actividad de bienveinda / Más información en la sesretaría académica
+img_040.png,train,media,1,viernnes,viernes,duplicar,Campeonato deportivo / Inscríbete hasta el viernnes en la sede Concepción / Dirección de comunicaciones
+img_041.png,train,dificil,0,,,,Noche de talentos / Solicita tu certificado en la secretaría / Cupos limitados por orden de llegada
+img_042.png,train,media,1,Enttrada,Entrada,duplicar,Semana de la innovación / Conoce las oportunidades de trabajo para ti / Enttrada liberada para estudiantes
+img_043.png,train,dificil,0,,,,Feria de empleo / Aprende con especialistas de la industria / Organiza la escuela de informática
+img_044.png,train,facil,1,hatsa,hasta,transponer,Semana de la innovación / Inscríbete hatsa el viernes en la sede Concepción / Más información en la secretaría académica
+img_045.png,test,dificil,0,,,,Semana de la innovación / Revisa la información en nuestro sitio web / Atención de lunes a viernes por la mañana
+img_046.png,test,dificil,1,ordeen,orden,duplicar,Programa de práctica profesional / Habrá café y una presentación de los proyectos / Cupos limitados por ordeen de llegada
+img_047.png,test,media,0,,,,Jornada de orientación / Participa y gana premios para tu carrera / Atención de lunes a viernes por la mañana
+img_048.png,train,media,1,ecsuela|koordinador|deportibo,escuela|coordinador|deportivo,transponer|confusion|confusion,Campeonato deportibo / Consulta los requisitos con tu koordinador académico / Organiza la ecsuela de informática
+img_049.png,train,media,0,,,,Semana de la innovación / Consulta los requisitos con tu coordinador académico / Cupos limitados por orden de llegada
+img_050.png,train,facil,1,Semaa|secretaria,Semana|secretaría,omitir|tilde,Semaa de la innovación / Habrá café y una presentación de los proyectos / Más información en la secretaria académica
+img_051.png,train,facil,0,,,,Jornada de orientación / Trae tu credencial y tu cédula de identidad / Más información en la secretaría académica
+img_052.png,train,media,1,veirnes,viernes,transponer,Concurso de proyectos / Habrá café y una presentación de los proyectos / Atención de lunes a veirnes por la mañana
+img_053.png,test,facil,0,,,,Taller de inteligencia artificial / Invita a tus compañeros y a tu familia / Atención de lunes a viernes por la mañana
+img_054.png,test,facil,0,,,,Charla de seguridad / Te esperamos en el auditorio principal / Organiza la escuela de informática
+img_055.png,test,dificil,1,prezentes|Organia,presentes|Organiza,confusion|omitir,Matrícula abierta / Más de cien empresas estarán prezentes / Organia la escuela de informática
+img_056.png,train,facil,1,Solicia,Solicita,omitir,Seminario de tecnología / Solicia tu certificado en la secretaría / Cupos limitados por orden de llegada
+img_057.png,train,facil,1,Cuppos,Cupos,duplicar,Seminario de tecnología / El plazo de postulación termina pronto / Cuppos limitados por orden de llegada
+img_058.png,train,media,1,viernez,viernes,confusion,Matrícula abierta / Revisa la información en nuestro sitio web / Atención de lunes a viernez por la mañana
+img_059.png,train,facil,0,,,,Campeonato deportivo / Solicita tu certificado en la secretaría / Dirección de comunicaciones
+img_060.png,train,media,1,acadéémica,académica,duplicar,Feria de empleo / Solicita tu certificado en la secretaría / Más información en la secretaría acadéémica
+img_061.png,test,dificil,0,,,,Jornada de orientación / Esta semana se realizará la actividad de bienvenida / Atención de lunes a viernes por la mañana
+img_062.png,test,media,1,actiividad|ciberseguridd,actividad|ciberseguridad,duplicar|omitir,Charla de ciberseguridd / Esta semana se realizará la actiividad de bienvenida / Más información en la secretaría académica
+img_063.png,test,media,0,,,,Charla de seguridad / Invita a tus compañeros y a tu familia / Organiza la escuela de informática
+img_064.png,train,dificil,1,sercetaría,secretaría,transponer,Biblioteca abierta / Esta semana se realizará la actividad de bienvenida / Más información en la sercetaría académica
+img_065.png,train,media,1,Ograniza|Expsoición|Havrá,Organiza|Exposición|Habrá,transponer|transponer|confusion,Expsoición de trabajos / Havrá café y una presentación de los proyectos / Ograniza la escuela de informática
+img_066.png,train,facil,0,,,,Charla de seguridad / Te esperamos en el auditorio principal / Cupos limitados por orden de llegada
+img_067.png,train,facil,1,Atencion|hacta,Atención|hasta,tilde|confusion,Semana de la innovación / Inscríbete hacta el viernes en la sede Concepción / Atencion de lunes a viernes por la mañana
+img_068.png,train,media,1,liverada,liberada,confusion,Taller de inteligencia artificial / El plazo de postulación termina pronto / Entrada liverada para estudiantes
+img_069.png,test,dificil,1,carrra|premioc,carrera|premios,omitir|confusion,Programa de práctica profesional / Participa y gana premioc para tu carrra / Entrada liberada para estudiantes
+img_070.png,test,media,1,seretaría,secretaría,omitir,Inscripciones disponibles / Invita a tus compañeros y a tu familia / Más información en la seretaría académica
+img_071.png,test,facil,1,viernez,viernes,confusion,Charla de ciberseguridad / Conoce las oportunidades de trabajo para ti / Atención de lunes a viernez por la mañana
+img_072.png,train,media,0,,,,Concurso de proyectos / El plazo de postulación termina pronto / Organiza la escuela de informática
+img_073.png,train,facil,1,libreada,liberada,transponer,Beca de excelencia académica / Invita a tus compañeros y a tu familia / Entrada libreada para estudiantes
+img_074.png,train,media,0,,,,Taller de inteligencia artificial / Aprende con especialistas de la industria / Entrada liberada para estudiantes
+img_075.png,train,media,0,,,,Matrícula abierta / Inscríbete hasta el viernes en la sede Concepción / Organiza la escuela de informática
+img_076.png,train,media,1,carrrera,carrera,duplicar,Concurso de proyectos / Participa y gana premios para tu carrrera / Atención de lunes a viernes por la mañana
+img_077.png,test,facil,1,Cnosulta,Consulta,transponer,Charla de seguridad / Cnosulta los requisitos con tu coordinador académico / Atención de lunes a viernes por la mañana
+img_078.png,test,facil,1,viernez,viernes,confusion,Charla de seguridad / Inscríbete hasta el viernez en la sede Concepción / Dirección de comunicaciones
+img_079.png,test,media,0,,,,Programa de práctica profesional / Te esperamos en el auditorio principal / Cupos limitados por orden de llegada
+img_080.png,train,media,0,,,,Campeonato deportivo / Habrá café y una presentación de los proyectos / Atención de lunes a viernes por la mañana
+img_081.png,train,facil,1,yegada|nuesttro,llegada|nuestro,confusion|duplicar,Matrícula abierta / Revisa la información en nuesttro sitio web / Cupos limitados por orden de yegada
+img_082.png,train,media,0,,,,Feria de empleo / Aprende con especialistas de la industria / Dirección de comunicaciones
+img_083.png,train,facil,1,cmunicaciones,comunicaciones,omitir,Biblioteca abierta / Invita a tus compañeros y a tu familia / Dirección de cmunicaciones
+img_084.png,train,facil,1,prácitca,práctica,transponer,Programa de prácitca profesional / Habrá café y una presentación de los proyectos / Más información en la secretaría académica
+img_085.png,test,facil,0,,,,Matrícula abierta / Trae tu credencial y tu cédula de identidad / Cupos limitados por orden de llegada
+img_086.png,test,media,1,Organia,Organiza,omitir,Matrícula abierta / Aprende con especialistas de la industria / Organia la escuela de informática
+img_087.png,test,media,0,,,,Biblioteca abierta / Inscríbete hasta el viernes en la sede Concepción / Entrada liberada para estudiantes
+img_088.png,train,facil,1,premioc,premios,confusion,Beca de excelencia académica / Participa y gana premioc para tu carrera / Atención de lunes a viernes por la mañana
+img_089.png,train,facil,1,hsata,hasta,transponer,Biblioteca abierta / Inscríbete hsata el viernes en la sede Concepción / Dirección de comunicaciones
+img_090.png,train,media,0,,,,Noche de talentos / Inscríbete hasta el viernes en la sede Concepción / Más información en la secretaría académica
+img_091.png,train,facil,0,,,,Charla de ciberseguridad / La actividad es gratuita para todos los estudiantes / Entrada liberada para estudiantes
+img_092.png,train,media,1,titulacion|lunez,titulación|lunes,tilde|confusion,Ceremonia de titulacion / Inscríbete hasta el viernes en la sede Concepción / Atención de lunez a viernes por la mañana
+img_093.png,test,facil,1,Soliicita|sercetaría,Solicita|secretaría,duplicar|transponer,Exposición de trabajos / Soliicita tu certificado en la secretaría / Más información en la sercetaría académica
+img_094.png,test,media,1,estudiiantes,estudiantes,duplicar,Programa de práctica profesional / Aprende con especialistas de la industria / Entrada liberada para estudiiantes
+img_095.png,test,facil,1,postulacin,postulación,omitir,Curso de programación / El plazo de postulacin termina pronto / Dirección de comunicaciones
+img_096.png,train,dificil,0,,,,Noche de talentos / Invita a tus compañeros y a tu familia / Organiza la escuela de informática
+img_097.png,train,media,0,,,,Programa de práctica profesional / La actividad es gratuita para todos los estudiantes / Más información en la secretaría académica
+img_098.png,train,media,1,prinsipal,principal,confusion,Taller de inteligencia artificial / Te esperamos en el auditorio prinsipal / Cupos limitados por orden de llegada
+img_099.png,train,facil,1,preios|Partcipa,premios|Participa,omitir|omitir,Exposición de trabajos / Partcipa y gana preios para tu carrera / Organiza la escuela de informática
+img_100.png,train,facil,1,induztria|prcática|Apende,industria|práctica|Aprende,confusion|transponer|omitir,Programa de prcática profesional / Apende con especialistas de la induztria / Dirección de comunicaciones
+img_101.png,test,facil,1,emmpresas,empresas,duplicar,Concurso de proyectos / Más de cien emmpresas estarán presentes / Dirección de comunicaciones
+img_102.png,test,facil,1,hatsa,hasta,transponer,Curso de programación / Inscríbete hatsa el viernes en la sede Concepción / Dirección de comunicaciones
+img_103.png,test,media,0,,,,Biblioteca abierta / Te esperamos en el auditorio principal / Más información en la secretaría académica
+img_104.png,train,media,0,,,,Taller de inteligencia artificial / Solicita tu certificado en la secretaría / Organiza la escuela de informática
+img_105.png,train,facil,1,odren|indstria,orden|industria,transponer|omitir,Jornada de orientación / Aprende con especialistas de la indstria / Cupos limitados por odren de llegada
+img_106.png,train,dificil,1,idetnidad,identidad,transponer,Noche de talentos / Trae tu credencial y tu cédula de idetnidad / Organiza la escuela de informática
+img_107.png,train,media,0,,,,Inscripciones disponibles / Trae tu credencial y tu cédula de identidad / Cupos limitados por orden de llegada
+img_108.png,train,media,1,Cermeonia|lleagda,Ceremonia|llegada,transponer|transponer,Cermeonia de titulación / Participa y gana premios para tu carrera / Cupos limitados por orden de lleagda
+img_109.png,test,media,1,ceguridad|prresentes,seguridad|presentes,confusion|duplicar,Charla de ceguridad / Más de cien empresas estarán prresentes / Dirección de comunicaciones
+img_110.png,test,media,0,,,,Campeonato deportivo / Inscríbete hasta el viernes en la sede Concepción / Organiza la escuela de informática
+img_111.png,test,media,0,,,,Charla de seguridad / Inscríbete hasta el viernes en la sede Concepción / Organiza la escuela de informática
+img_112.png,train,media,0,,,,Charla de ciberseguridad / Aprende con especialistas de la industria / Atención de lunes a viernes por la mañana
+img_113.png,train,facil,0,,,,Inscripciones disponibles / Esta semana se realizará la actividad de bienvenida / Entrada liberada para estudiantes
+img_114.png,train,facil,0,,,,Noche de talentos / Invita a tus compañeros y a tu familia / Atención de lunes a viernes por la mañana
+img_115.png,train,media,1,Conuslta,Consulta,transponer,Semana de la innovación / Conuslta los requisitos con tu coordinador académico / Atención de lunes a viernes por la mañana
+img_116.png,train,facil,0,,,,Taller de inteligencia artificial / Esta semana se realizará la actividad de bienvenida / Cupos limitados por orden de llegada
+img_117.png,test,facil,1,Projrama,Programa,confusion,Projrama de práctica profesional / Aprende con especialistas de la industria / Dirección de comunicaciones
+img_118.png,test,media,1,estuddiantes,estudiantes,duplicar,Concurso de proyectos / Habrá café y una presentación de los proyectos / Entrada liberada para estuddiantes
+img_119.png,test,media,0,,,,Concurso de proyectos / Invita a tus compañeros y a tu familia / Dirección de comunicaciones
+img_120.png,train,media,0,,,,Curso de programación / Consulta los requisitos con tu coordinador académico / Entrada liberada para estudiantes
+img_121.png,train,media,0,,,,Inscripciones disponibles / Solicita tu certificado en la secretaría / Entrada liberada para estudiantes
+img_122.png,train,dificil,0,,,,Curso de programación / Conoce las oportunidades de trabajo para ti / Entrada liberada para estudiantes
+img_123.png,train,facil,1,llejada|Habá|proyectoc,llegada|Habrá|proyectos,confusion|omitir|confusion,Feria de empleo / Habá café y una presentación de los proyectoc / Cupos limitados por orden de llejada
+img_124.png,train,dificil,1,compañeroz,compañeros,confusion,Exposición de trabajos / Invita a tus compañeroz y a tu familia / Cupos limitados por orden de llegada
+img_125.png,test,dificil,1,Nokhe,Noche,confusion,Nokhe de talentos / Aprende con especialistas de la industria / Entrada liberada para estudiantes
+img_126.png,test,dificil,0,,,,Jornada de orientación / Aprende con especialistas de la industria / Organiza la escuela de informática
+img_127.png,test,facil,1,actiidad,actividad,omitir,Semana de la innovación / Esta semana se realizará la actiidad de bienvenida / Cupos limitados por orden de llegada
+img_128.png,train,dificil,0,,,,Noche de talentos / Conoce las oportunidades de trabajo para ti / Entrada liberada para estudiantes
+img_129.png,train,media,1,innovacion,innovación,tilde,Semana de la innovacion / Aprende con especialistas de la industria / Atención de lunes a viernes por la mañana
+img_130.png,train,facil,1,cecretaría,secretaría,confusion,Exposición de trabajos / Participa y gana premios para tu carrera / Más información en la cecretaría académica
+img_131.png,train,facil,1,terimna,termina,transponer,Concurso de proyectos / El plazo de postulación terimna pronto / Dirección de comunicaciones
+img_132.png,train,facil,0,,,,"Inscripciones disponibles / Los cupos son limitados, reserva tu lugar / Atención de lunes a viernes por la mañana"
+img_133.png,test,facil,1,estarn,estarán,omitir,Feria de empleo / Más de cien empresas estarn presentes / Cupos limitados por orden de llegada
+img_134.png,test,facil,0,,,,Biblioteca abierta / Esta semana se realizará la actividad de bienvenida / Atención de lunes a viernes por la mañana
+img_135.png,test,facil,0,,,,Curso de programación / Solicita tu certificado en la secretaría / Más información en la secretaría académica
+img_136.png,train,dificil,0,,,,Programa de práctica profesional / La actividad es gratuita para todos los estudiantes / Atención de lunes a viernes por la mañana
+img_137.png,train,media,0,,,,Semana de la innovación / Habrá café y una presentación de los proyectos / Organiza la escuela de informática
+img_138.png,train,media,0,,,,Jornada de orientación / Revisa la información en nuestro sitio web / Dirección de comunicaciones
+img_139.png,train,media,1,persentes|liberaada,presentes|liberada,transponer|duplicar,Charla de seguridad / Más de cien empresas estarán persentes / Entrada liberaada para estudiantes
+img_140.png,train,media,1,Entrdaa,Entrada,transponer,Charla de seguridad / Trae tu credencial y tu cédula de identidad / Entrdaa liberada para estudiantes
+img_141.png,test,media,1,soordinador|Conssulta|Chaarla,coordinador|Consulta|Charla,confusion|duplicar|duplicar,Chaarla de seguridad / Conssulta los requisitos con tu soordinador académico / Entrada liberada para estudiantes
+img_142.png,test,facil,1,compaañeros|comunicacines,compañeros|comunicaciones,duplicar|omitir,Matrícula abierta / Invita a tus compaañeros y a tu familia / Dirección de comunicacines
+img_143.png,test,facil,1,Atencion,Atención,tilde,Seminario de tecnología / Aprende con especialistas de la industria / Atencion de lunes a viernes por la mañana
+img_144.png,train,media,1,Cnoce,Conoce,omitir,Matrícula abierta / Cnoce las oportunidades de trabajo para ti / Dirección de comunicaciones
+img_145.png,train,media,1,programacion|viernees,programación|viernes,tilde|duplicar,Curso de programacion / La actividad es gratuita para todos los estudiantes / Atención de lunes a viernees por la mañana
+img_146.png,train,facil,0,,,,Matrícula abierta / Más de cien empresas estarán presentes / Cupos limitados por orden de llegada
+img_147.png,train,facil,1,Bibliotea,Biblioteca,omitir,Bibliotea abierta / Revisa la información en nuestro sitio web / Entrada liberada para estudiantes
+img_148.png,train,facil,0,,,,Beca de excelencia académica / Trae tu credencial y tu cédula de identidad / Organiza la escuela de informática
+img_149.png,test,facil,0,,,,Ceremonia de titulación / Aprende con especialistas de la industria / Organiza la escuela de informática
+img_150.png,test,media,0,,,,Exposición de trabajos / Inscríbete hasta el viernes en la sede Concepción / Cupos limitados por orden de llegada
+img_151.png,test,facil,1,nueestro|citio,nuestro|sitio,duplicar|confusion,Noche de talentos / Revisa la información en nueestro citio web / Cupos limitados por orden de llegada
+img_152.png,train,facil,0,,,,Taller de inteligencia artificial / Solicita tu certificado en la secretaría / Organiza la escuela de informática
+img_153.png,train,media,0,,,,Concurso de proyectos / La actividad es gratuita para todos los estudiantes / Entrada liberada para estudiantes
+img_154.png,train,dificil,1,acadéimca,académica,transponer,Beca de excelencia acadéimca / Aprende con especialistas de la industria / Entrada liberada para estudiantes
+img_155.png,train,facil,1,mañaa,mañana,omitir,Inscripciones disponibles / Aprende con especialistas de la industria / Atención de lunes a viernes por la mañaa
+img_156.png,train,media,1,traabajo,trabajo,duplicar,Inscripciones disponibles / Conoce las oportunidades de traabajo para ti / Más información en la secretaría académica
+img_157.png,test,media,1,coorrdinador|academico|eccuela,coordinador|académico|escuela,duplicar|tilde|confusion,Jornada de orientación / Consulta los requisitos con tu coorrdinador academico / Organiza la eccuela de informática
+img_158.png,test,facil,0,,,,Feria de empleo / Aprende con especialistas de la industria / Dirección de comunicaciones
+img_159.png,test,dificil,0,,,,Jornada de orientación / Trae tu credencial y tu cédula de identidad / Dirección de comunicaciones

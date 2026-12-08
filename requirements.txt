@@ -1,0 +1,7 @@
+# Lo que necesita el MODELO (el contenedor lo instala solo). Lo demas lo agregan ustedes segun lo que construyan.
+fastapi==0.165.0
+uvicorn==0.54.0
+python-multipart==0.0.32
+pillow==12.3.0
+pytesseract==0.3.13
+pyspellchecker==0.9.1

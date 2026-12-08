@@ -1,0 +1,16 @@
+FROM python:3.13-slim
+# Algunas redes bloquean el puerto 80 (http) hacia los repositorios de Debian (error 403): se usa https.
+RUN sed -i 's|http://deb.debian.org|https://deb.debian.org|g' /etc/apt/sources.list.d/debian.sources /etc/apt/sources.list 2>/dev/null || true \
+    && apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-spa \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /opt/program
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY app ./app
+COPY modelo /opt/ml/model
+ENV PYTHONPATH=/opt/program MODEL_DIR=/opt/ml/model
+# SageMaker ejecuta "docker run <imagen> serve": por eso existe un programa llamado "serve" en el PATH.
+RUN printf '#!/bin/sh\nexec uvicorn app.servidor_modelo:app --host 0.0.0.0 --port 8080\n' > /usr/local/bin/serve \
+    && chmod +x /usr/local/bin/serve
+EXPOSE 8080
+CMD ["serve"]

@@ -1,0 +1,105 @@
+{
+  "particion": "test",
+  "params": {
+    "umbral_zipf": 1.5,
+    "razon_tilde": 2,
+    "conf_ocr_min": 0,
+    "largo_minimo": 3,
+    "distancia_max": 1,
+    "psm": 3,
+    "idioma_ocr": "spa",
+    "max_sugerencias": 3
+  },
+  "metricas": {
+    "todas": {
+      "imagen": {
+        "accuracy": 0.9833,
+        "precision": 0.9706,
+        "recall": 1.0,
+        "f1": 0.9851,
+        "matriz": {
+          "TP": 33,
+          "TN": 26,
+          "FP": 1
+        },
+        "imagenes": 60
+      },
+      "palabra": {
+        "precision": 0.9796,
+        "recall": 0.9412,
+        "f1": 0.96,
+        "tp": 48,
+        "fp": 1,
+        "fn": 3,
+        "sugerencia_top1": 0.9583
+      }
+    },
+    "facil": {
+      "imagen": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matriz": {
+          "TN": 12,
+          "TP": 15
+        },
+        "imagenes": 27
+      },
+      "palabra": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9744,
+        "tp": 19,
+        "fp": 0,
+        "fn": 1,
+        "sugerencia_top1": 0.9474
+      }
+    },
+    "media": {
+      "imagen": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matriz": {
+          "TP": 14,
+          "TN": 9
+        },
+        "imagenes": 23
+      },
+      "palabra": {
+        "precision": 1.0,
+        "recall": 0.92,
+        "f1": 0.9583,
+        "tp": 23,
+        "fp": 0,
+        "fn": 2,
+        "sugerencia_top1": 1.0
+      }
+    },
+    "dificil": {
+      "imagen": {
+        "accuracy": 0.9,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "matriz": {
+          "FP": 1,
+          "TN": 5,
+          "TP": 4
+        },
+        "imagenes": 10
+      },
+      "palabra": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "sugerencia_top1": 0.8333
+      }
+    }
+  }
+}
